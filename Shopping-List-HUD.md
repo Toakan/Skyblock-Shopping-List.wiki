@@ -19,6 +19,8 @@ A small padlock after rows you still need to make whose recipe has to be unlocke
 At the bottom of the HUD: what the whole list costs at NPCs, like the bottom line of an invoice. **Buy** is the coins to buy every raw material in the Total from NPC shops, **Sell** is what NPCs pay for them. It covers everything the list needs, including what you already hold. Coin prices only: buy prices are the cheapest NPC shop offer that costs coins alone (e.g. Coal: 8 coins for 2 at the Mine Merchant, so 4 each), and sell prices come from Hypixel's item list. Many items have no NPC price (bazaar-only items, mob drops), so each line says how many of the items have one, e.g. `Buy: 1,240 coins (12/15 items)`; those without one are left out of the sum. Coins on the list count towards Buy.
 
 ## Forge times
+![The HUD counting down forge times while the Drill Parts menu is open](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Live-Forge-Tracking.gif)
+
 Rows made in the Forge show how long is still ahead, e.g. `Titanium Drill DR-X455 [25hrs]`: every forge craft still to make for that row, one after another (forge time × how many are still needed, plus all its ingredients). That is the worst case: forging several at once finishes sooner. Items cooking now add the time they have left and count down on their real timer. Crafts not started yet get your **Quick Forge** perk (read when you open Heart of the Mountain) and Cole's **Molten Forge** while he is mayor or minister (the mayor is checked hourly, only while Forge times is on). Settings > Rows > Forge times: Every row, Top level only, or Off. Long names are cut short so the time always shows.
 
 ## Pop-ups
