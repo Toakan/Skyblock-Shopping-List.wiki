@@ -5,3 +5,4 @@
 - [[Menu]]
 - [[Appearance]]
 - [[Recipes and Items]]
+- [[Other Mods]]

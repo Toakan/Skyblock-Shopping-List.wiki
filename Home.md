@@ -14,6 +14,7 @@ Nothing in the mod is limited to Ironman profiles. On a regular profile it works
 - [[Menu]]: the List, Resources, Recipes, Forge and Settings tabs, saved lists and recipe filters.
 - [[Appearance]]: colours, fonts, sizes, HUD scale, moving and resizing panels, presets and share codes.
 - [[Recipes and Items]]: which recipes are covered, pets, coins and shop currencies.
+- [[Other Mods]]: extras when SkyBlock Item List or Mod Menu is installed.
 
 Installation, requirements, the Hypixel rules, network access and credits are in the
 [readme](https://github.com/Toakan/Skyblock-Shopping-List#readme).
