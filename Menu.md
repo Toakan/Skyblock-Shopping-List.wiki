@@ -1,7 +1,11 @@
 Press `V` (or `/ssl menu`) to open the menu. It has five tabs.
 
 ## List
+![The List tab: recipes, the shopping list with its preview tree, NPC price and saved lists](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Live-Recipe-Track.gif)
+
 Opens first. Search recipes, type how many you want and click a recipe to add it (up to 3 by default). Each entry has ▲ / ▼ to change its order, its own amount box and an × to remove it, plus **Clear list**. Order is priority: when recipes share materials, the higher one gets them first. Each entry's **=** / **+** button sets what its amount means: **=** Have total (default: how many you want in total, so what you already hold counts) or **+** Add more (how many more to make on top of what you hold when you switch). Below is a preview of what the HUD shows, with the NPC price line under it. On the right, **Saved lists** keeps named lists (e.g. Mining, Foraging): type a name and click **Save**, click a saved list to load it in place of the current one, or click its × twice to delete it. Saved lists are shared by all profiles. Under the search box, four filter buttons narrow the recipe list (left click to cycle, right click to go back): **Name** / **Uses** (Uses searches ingredients, so *coal* finds Torch), item type (Armor, Accessory, Pet, Weapon, Tool, Equipment, Other), rarity, and **Owned** / **Missing**. Type and rarity come from the downloaded recipe data.
+
+![Searching recipes and cycling the filter buttons](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Live-Recipe-Search.gif)
 
 ## Resources
 Your item counts with search. Type in a box or use − / + to correct a count; changes save straight away. **Show all** also lists items you have none of.
