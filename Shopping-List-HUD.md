@@ -1,0 +1,25 @@
+The HUD (`H` to toggle) shows:
+
+## Total
+Every raw material still needed across all recipes, missing items first. Slide **Total lists** to a level to sum the steps in between instead: Level 1 is the pieces each recipe takes directly (e.g. Drill Motor, Refined Titanium), Level 2 what those take, up to Level 5. Raw materials needed above the chosen level are listed as they are. Set **Total panel** to Own panel to give the Total its own panel you can move, resize and scale in **Move HUD...**, like Craftable and Forging. Your stock is shared between recipes, never counted twice (earlier entries get it first).
+
+## Recipe trees
+One tree per recipe, in the order of your list.
+
+## Craftable
+Intermediates you can make right now.
+
+## Forging
+Items cooking in your Dwarven Forge that the list needs, with time left. Updated when you open The Forge.
+
+## Recipe locks
+A small padlock after rows you still need to make whose recipe has to be unlocked first: a collection tier, a Heart of the Mountain tier or a slayer level. Rows with such a requirement further down their tree get the padlock too, so you see it before committing to the whole craft, even with the row collapsed. In the List tab preview, hover the row to see what it requires, e.g. `Requires: HotM 6`, then under **Needs below** each lower requirement with its item, e.g. `HotM 2 (Refined Titanium)`. The requirement comes from the NEU repository. Your own collections and levels aren't read, so the padlock shows even if you've already unlocked the recipe; rows you already have enough of never show one.
+
+## NPC price
+At the bottom of the HUD: what the whole list costs at NPCs, like the bottom line of an invoice. **Buy** is the coins to buy every raw material in the Total from NPC shops, **Sell** is what NPCs pay for them. It covers everything the list needs, including what you already hold. Coin prices only: buy prices are the cheapest NPC shop offer that costs coins alone (e.g. Coal: 8 coins for 2 at the Mine Merchant, so 4 each), and sell prices come from Hypixel's item list. Many items have no NPC price (bazaar-only items, mob drops), so each line says how many of the items have one, e.g. `Buy: 1,240 coins (12/15 items)`; those without one are left out of the sum. Coins on the list count towards Buy.
+
+## Forge times
+Rows made in the Forge show how long is still ahead, e.g. `Titanium Drill DR-X455 [25hrs]`: every forge craft still to make for that row, one after another (forge time × how many are still needed, plus all its ingredients). That is the worst case: forging several at once finishes sooner. Items cooking now add the time they have left and count down on their real timer. Crafts not started yet get your **Quick Forge** perk (read when you open Heart of the Mountain) and Cole's **Molten Forge** while he is mayor or minister (the mayor is checked hourly, only while Forge times is on). Settings > Rows > Forge times: Every row, Top level only, or Off. Long names are cut short so the time always shows.
+
+## Pop-ups
+When a recipe has everything it needs you get a "Ready to craft" pop-up, and once you have made the amount you asked for an "Item achieved" pop-up and the recipe leaves the list (both can be turned off in Settings).
