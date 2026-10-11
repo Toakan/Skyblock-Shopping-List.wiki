@@ -4,6 +4,8 @@ The HUD (`H` to toggle) shows:
 Every raw material still needed across all recipes, missing items first. Slide **Total lists** to a level to sum the steps in between instead: Level 1 is the pieces each recipe takes directly (e.g. Drill Motor, Refined Titanium), Level 2 what those take, up to Level 5. Raw materials needed above the chosen level are listed as they are. Set **Total panel** to Own panel to give the Total its own panel you can move, resize and scale in **Move HUD...**, like Craftable and Forging. Your stock is shared between recipes, never counted twice (earlier entries get it first).
 
 ## Recipe trees
+![The HUD with the full Chestplate of Divan tree, down to rough gemstones](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Recipe-Tree-HUD.png)
+
 One tree per recipe, in the order of your list.
 
 ## Craftable
@@ -13,6 +15,8 @@ Intermediates you can make right now.
 Items cooking in your Dwarven Forge that the list needs, with time left. Updated when you open The Forge.
 
 ## Recipe locks
+![Hovering a locked row in the List tab: Needs below lists HotM and Gemstone collection tiers](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Recipe-Locks-Tooltip.png)
+
 A small padlock after rows you still need to make whose recipe has to be unlocked first: a collection tier, a Heart of the Mountain tier or a slayer level. Rows with such a requirement further down their tree get the padlock too, so you see it before committing to the whole craft, even with the row collapsed. In the List tab preview, hover the row to see what it requires, e.g. `Requires: HotM 6`, then under **Needs below** each lower requirement with its item, e.g. `HotM 2 (Refined Titanium)`. The requirement comes from the NEU repository. Your own collections and levels aren't read, so the padlock shows even if you've already unlocked the recipe; rows you already have enough of never show one.
 
 ## NPC price
