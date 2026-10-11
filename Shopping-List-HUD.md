@@ -9,9 +9,13 @@ Every raw material still needed across all recipes, missing items first. Slide *
 One tree per recipe, in the order of your list.
 
 ## Craftable
+![The Craftable panel listing Enchanted Titanium and Refined Titanium next to the crafting menu](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Craftable-Panel.png)
+
 Intermediates you can make right now.
 
 ## Forging
+![The Forging panel counting down a Drill Motor and a Mithril-Plated Drill Engine](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Forging-Panel.png)
+
 Items cooking in your Dwarven Forge that the list needs, with time left. Updated when you open The Forge.
 
 ## Recipe locks
