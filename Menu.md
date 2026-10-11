@@ -7,6 +7,10 @@ Opens first. Search recipes, type how many you want and click a recipe to add it
 
 ![Searching recipes and cycling the filter buttons](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Live-Recipe-Search.gif)
 
+| Search by name | **Uses**: recipes that take the item | Type and rarity filters |
+| --- | --- | --- |
+| ![Name search for hard stone](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Search-by-Name.png) | ![Uses search for hard stone](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Search-by-Ingredient.png) | ![Wolf with the Pet and Rare filters](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Search-with-Filters.png) |
+
 ## Resources
 Your item counts with search. Type in a box or use − / + to correct a count; changes save straight away. **Show all** also lists items you have none of.
 
