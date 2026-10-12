@@ -22,4 +22,4 @@ Each SkyBlock profile keeps its own counts and shopping list, and switching prof
 | `/ssl reset` | Delete the current profile's tracked data and the HUD settings |
 | `/ssl credits` | Show credits |
 
-`/ir` still works as an alias for `/ssl`, and `/ssl widget` for `/ssl menu`. Keys can be rebound under Options > Controls > Key Binds > Skyblock Shopping List (or Settings → Key binds...).
+Keys can be rebound under Options > Controls > Key Binds > Skyblock Shopping List (or Settings → Key binds...).
