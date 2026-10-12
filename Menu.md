@@ -1,4 +1,4 @@
-Press `V` (or `/ssl menu`) to open the menu. It has five tabs.
+Press `V` (or `/ssl menu`) to open the menu. It has five tabs, all laid out the same way: section titles at the top, the recipe picker (search, amount and filters) on the left of List, Recipes and Forge, and the HUD switch bottom left. Search text and filters stay as you set them when you switch tabs. Hover a recipe, or a row of a recipe tree, to see the item's description (from the downloaded recipe data).
 
 ## List
 ![The List tab: recipes, the shopping list with its preview tree, NPC price and saved lists](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Live-Recipe-Track.gif)
@@ -15,10 +15,10 @@ Opens first. Search recipes, type how many you want and click a recipe to add it
 Your item counts with search. Type in a box or use − / + to correct a count; changes save straight away. **Show all** also lists items you have none of.
 
 ## Recipes
-Browse any recipe's full tree for a chosen amount, and **Add to list**.
+Pick a recipe on the left (same search and filters as the List tab) to see its materials and full tree for the amount in the × box; **Add to list** is at the bottom.
 
 ## Forge
-What you still need for one recipe, with **Add to list**.
+Pick a recipe on the left to see whether you can craft it and what you still need for the amount in the × box; **Add to list** is at the bottom.
 
 ## Settings
 Opens the settings screen (YetAnotherConfigLib, same style as Skyblocker), with three tabs. Changes apply when you press Save.
