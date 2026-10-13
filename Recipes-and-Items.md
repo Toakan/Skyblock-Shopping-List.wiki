@@ -5,3 +5,6 @@ Recipes cover crafting, the Dwarven Forge and NPC shop purchases (for items with
 
 ## Coins
 **Coins** count as an item: your purse is read from the SkyBlock sidebar, and your bank balance each time you open the bank menu. Balances above about 2.1 billion are shown capped at that.
+
+## Powder
+**Mithril Powder**, **Gemstone Powder** and **Glacite Powder** can go on the list as goals, e.g. 50,000 Mithril Powder for your next HotM perk. Your amounts are read from the tab list's **Powders** widget (`Mithril: 102,455`), so they update while that widget is shown and keep the last value when it isn't. Each profile keeps its own.
