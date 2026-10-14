@@ -16,7 +16,10 @@ Intermediates you can make right now.
 ## Forging
 ![The Forging panel counting down a Drill Motor and a Mithril-Plated Drill Engine](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Forging-Panel.png)
 
-Items cooking in your Dwarven Forge that the list needs, with time left. Updated when you open The Forge.
+Items cooking in your Dwarven Forge, with time left. Updated when you open The Forge. Settings > Sections > Forging section picks what it shows:
+- **All** (default): every forge slot. Items the list needs come first; the rest follow in the **Forging text (not on list)** colour (red by default, set in Appearance).
+- **Listed**: only items the list needs.
+- **Off**: no Forging section.
 
 ## Recipe locks
 ![Hovering a locked row in the List tab: Needs below lists HotM and Gemstone collection tiers](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Recipe-Locks-Tooltip.png)
