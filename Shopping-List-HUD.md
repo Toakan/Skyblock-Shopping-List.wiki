@@ -31,5 +31,7 @@ At the bottom of the HUD: what the whole list costs at NPCs, like the bottom lin
 
 Rows made in the Forge show how long is still ahead, e.g. `Titanium Drill DR-X455 [25hrs]`: every forge craft still to make for that row, one after another (forge time × how many are still needed, plus all its ingredients). That is the worst case: forging several at once finishes sooner. Items cooking now add the time they have left and count down on their real timer. Crafts not started yet get your **Quick Forge** perk (read when you open Heart of the Mountain) and Cole's **Molten Forge** while he is mayor or minister (the mayor is checked hourly, only while Forge times is on). Times are rounded up (1h 41m shows `[2hrs]`). Settings > Rows > Forge times: Every row, Top level only, or Off. Long names are cut short so the time always shows.
 
-## Pop-ups
-When a recipe has everything it needs you get a "Ready to craft" pop-up, and once you have made the amount you asked for an "Item achieved" pop-up and the recipe leaves the list (both can be turned off in Settings).
+## Notifications
+When a recipe has everything it needs you get a "Ready to craft" notification, and once you have made the amount you asked for an "Item achieved" one and the recipe leaves the list (if Auto-remove is on). The mod also names the sacks to open after you join ("Sacks to open"), and reminds you when no sack has been opened for an hour while the list has items ("Sack reminder", at most once an hour).
+
+Settings > Notifications sets each one to **Off**, **Chat**, **Toast** (a pop-up in the corner) or **Both**. Defaults: Ready to craft and Item achieved as toasts, the two sack messages in chat. Notifications only show while on SkyBlock. Toasts use the vanilla notification type, so toast mods such as FancyNotify restyle and filter them (under its Systems filter).
