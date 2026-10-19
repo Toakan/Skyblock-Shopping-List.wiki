@@ -18,7 +18,7 @@ Your item counts with search. Type in a box or use − / + to correct a count; c
 Pick a recipe on the left (same search and filters as the List tab) to see its materials and full tree for the amount in the × box; **Add to list** is at the bottom.
 
 ## Forge
-Pick a recipe on the left to see whether you can craft it and what you still need for the amount in the × box; **Add to list** is at the bottom.
+Pick a recipe on the left to see whether you can craft it and what you still need for the amount in the × box; **Add to list** is at the bottom. Rows in the tree are red while something is missing, yellow when you can craft them from what you have, and green when you hold them; they update as your items change.
 
 ## Settings
 Opens the settings screen (YetAnotherConfigLib, same style as Skyblocker), with three tabs. Changes apply when you press Save.
