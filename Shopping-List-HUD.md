@@ -21,6 +21,24 @@ Items cooking in your Dwarven Forge, with time left. Updated when you open The F
 - **Listed**: only items the list needs.
 - **Off**: no Forging section.
 
+## Mob drops
+For items on your list that drop from mobs (anywhere in a recipe tree): how many kills you've done since the last drop, and about how many more it takes. It is off by default. Turn it on in Settings > Sections > Mob drops section. It has its own panel unless you move it into the main panel.
+
+Each line reads like `Ender Necklace (Zealot): 312 kills, best 15, you 88, worst 400 left`:
+- **Best**: lucky, with your Magic Find. A quarter of players have the drop by then.
+- **You**: the average with your Magic Find.
+- **Worst**: the average with no Magic Find. A line past this turns the **Mob drops text (overdue)** colour (red by default).
+
+Settings > Sections > Mob drops estimates shows one of these or all three.
+
+Where the numbers come from:
+- **Drop chances**: the NEU item repo, already downloaded with the recipes. When several mobs drop an item, the one with the highest chance is used.
+- **Kills**: each "+X Combat" in the action bar counts as one kill. Every combat kill counts, whatever the mob, so kill the right mob.
+- **A drop**: a RARE DROP message for the item puts its count back to 0. The item stays on the panel until the list has enough.
+- **Magic Find**: read from the tab list's Stats widget when it shows Magic Find, otherwise from the last RARE DROP message. A value set in Settings > Sections > Magic Find (above 0) is used instead. Magic Find only raises drops below 5%. Looting and Pet Luck aren't counted.
+
+Kill counts are kept per SkyBlock profile. Settings > Sections > Reset kill counts starts them all from 0.
+
 ## Recipe locks
 ![Hovering a locked row in the List tab: Needs below lists HotM and Gemstone collection tiers](https://raw.githubusercontent.com/wiki/Toakan/Skyblock-Shopping-List/Images/Recipe-Locks-Tooltip.png)
 
