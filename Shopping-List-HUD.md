@@ -32,8 +32,8 @@ Each line reads like `Ender Necklace (Zealot): 312 kills, best 15, you 88, worst
 Settings > Sections > Mob drops estimates shows one of these or all three.
 
 Where the numbers come from:
-- **Drop chances**: the NEU item repo, already downloaded with the recipes. When several mobs drop an item, the one with the highest chance is used.
-- **Kills**: each "+X Combat" in the action bar counts as one kill. Every combat kill counts, whatever the mob, so kill the right mob.
+- **Drop chances**: the NEU item repo, already downloaded with the recipes. Guaranteed (100%) drops are left out, since they need no estimate.
+- **Kills**: a mob you hit that then dies counts as one kill. Its name is read from the nameplate above it (e.g. "[Lv55] Zealot"), and the kill only counts for items that mob drops. Each line shows the mob you've been killing for that item. Before your first kill, it shows the mob with the highest chance. Kills only count when you hit the mob yourself, so bow or ability kills of mobs you never hit don't count.
 - **A drop**: a RARE DROP message for the item puts its count back to 0. The item stays on the panel until the list has enough.
 - **Magic Find**: read from the tab list's Stats widget when it shows Magic Find, otherwise from the last RARE DROP message. A value set in Settings > Sections > Magic Find (above 0) is used instead. Magic Find only raises drops below 5%. Looting and Pet Luck aren't counted.
 
